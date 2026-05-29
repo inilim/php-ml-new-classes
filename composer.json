@@ -1,0 +1,36 @@
+{
+  "name": "inilim/php-ml-new-classes",
+  "description": "",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "Inilim\\PhpMlNewClass\\": "src/"
+    },
+    "files": []
+  },
+  "authors": [
+    {
+      "name": "inilim"
+    },
+    {
+      "name": "internet community"
+    }
+  ],
+  "require": {
+    "php": ">=8.4",
+    "php-ai/php-ml": "^0.10.0",
+    "inilim/tools": "^0.0.29052026",
+    "inilim/ipdo": "^0.0.29052026",
+    "inilim/di": "^0.0.29052026"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "require-dev": {
+    "phpunit/phpunit": "^13.1"
+  },
+  "scripts": {
+    "phpunit": [
+      "php84 vendor/bin/phpunit tests"
+    ]
+  }
+}
