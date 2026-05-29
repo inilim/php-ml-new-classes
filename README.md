@@ -1,0 +1,1 @@
+The purpose of the package is to convert classes from the original package to classes using sqlite, so that the data is stored directly in the file, and not in RAM.

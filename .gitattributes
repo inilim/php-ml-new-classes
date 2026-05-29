@@ -8,3 +8,4 @@
 /phpunit.xml export-ignore
 /phpstan.neon export-ignore
 /README.md export-ignore
+/readme.md export-ignore
