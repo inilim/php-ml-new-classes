@@ -8,6 +8,11 @@
     },
     "files": []
   },
+  "autoload-dev": {
+    "psr-4": {
+      "PhpMlNewClass\\Tests\\": "tests/"
+    }
+  },
   "authors": [
     {
       "name": "inilim"

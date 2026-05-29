@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Phpml\Tests\Classification;
+namespace PhpMlNewClass\Tests\Classification;
 
 use Inilim\PhpMlNewClass\Classification\NaiveBayesSqlite;
 use Inilim\Tool\FS;
