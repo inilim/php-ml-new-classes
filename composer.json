@@ -24,9 +24,9 @@
   "require": {
     "php": ">=8.4",
     "php-ai/php-ml": "^0.10.0",
-    "inilim/tools": "^0.0.29052026",
-    "inilim/ipdo": "^0.0.29052026",
-    "inilim/di": "^0.0.29052026"
+    "inilim/tools": "0.0.*",
+    "inilim/ipdo": "0.0.*",
+    "inilim/di": "0.0.*"
   },
   "minimum-stability": "dev",
   "prefer-stable": true,
